@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function Store() {
   return (
     <div className="back_shad">
-      <div className="flex items-center justify-center gap-3 mb-5">
+      <div className="flex items-center justify-center gap-3 mb-3">
         <Image
           src="/google_store.png"
           alt="google_store"

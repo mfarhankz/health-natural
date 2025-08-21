@@ -7,7 +7,7 @@ export default function CustomerRating() {
         <h2 className="leading-[38px] tracking-[-0.8px]">
           HealisticMD’s Customer Rating
         </h2>
-        <p className="mb-5 text-[#F77F0F] text-[20px]">
+        <p className="mb-5 text-[#F77F0F] text-[18px]">
           (from verified users)
         </p>
         <span className="flex items-center rounded-2xl p-1 pr-3 ml-3 bg-[#FD6] font-[600] text-[15px]">
@@ -44,9 +44,9 @@ export default function CustomerRating() {
               </span>
               <div className="">
                 <div className="flex items-center">
-                  <h2 className="leading-[40px] tracking-[-0.28px]">
+                  <h3 className="leading-[40px] tracking-[-0.28px]">
                     Olivia J.
-                  </h2>
+                  </h3>
                   <Image
                     src="/tick.svg"
                     alt="tick"
@@ -54,7 +54,7 @@ export default function CustomerRating() {
                     height={20}
                   />
                 </div>
-                <p className="text-[20px]">Verified User</p>
+                <p className="text-[18px]">Verified User</p>
               </div>
             </div>
             <div className="text-right">
@@ -64,7 +64,7 @@ export default function CustomerRating() {
                 width={124}
                 height={21}
               />
-              <h2>5.0</h2>
+              <h3>5.0</h3>
             </div>
           </div>
         </div>
@@ -90,9 +90,9 @@ export default function CustomerRating() {
               </span>
               <div className="">
                 <div className="flex items-center">
-                  <h2 className="leading-[40px] tracking-[-0.28px]">
+                  <h3 className="leading-[40px] tracking-[-0.28px]">
                     Audrey Mae.
-                  </h2>
+                  </h3>
                   <Image
                     src="/tick.svg"
                     alt="tick"
@@ -100,7 +100,7 @@ export default function CustomerRating() {
                     height={20}
                   />
                 </div>
-                <p className="text-[20px]">Verified User</p>
+                <p className="text-[18px]">Verified User</p>
               </div>
             </div>
             <div className="text-right">
@@ -110,7 +110,7 @@ export default function CustomerRating() {
                 width={124}
                 height={21}
               />
-              <h2>5.0</h2>
+              <h3>5.0</h3>
             </div>
           </div>
         </div>
@@ -139,9 +139,9 @@ export default function CustomerRating() {
               </span>
               <div className="">
                 <div className="flex items-center">
-                  <h2 className="leading-[40px] tracking-[-0.28px]">
+                  <h3 className="leading-[40px] tracking-[-0.28px]">
                     Alex M.
-                  </h2>
+                  </h3>
                   <Image
                     src="/tick.svg"
                     alt="tick"
@@ -149,7 +149,7 @@ export default function CustomerRating() {
                     height={20}
                   />
                 </div>
-                <p className="text-[20px]">Verified User</p>
+                <p className="text-[18px]">Verified User</p>
               </div>
             </div>
             <div className="text-right">
@@ -159,7 +159,7 @@ export default function CustomerRating() {
                 width={124}
                 height={21}
               />
-              <h2>4.5</h2>
+              <h3>4.5</h3>
             </div>
           </div>
         </div>

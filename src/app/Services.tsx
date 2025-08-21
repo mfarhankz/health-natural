@@ -675,7 +675,7 @@ export default function Services() {
   );
 
   return (
-    <div className="py-[50px]">
+    <div>
       <div className="flex flex-col items-center justify-center text-center mb-10">
         <h2 className="">What Do You Want to Improve Today?</h2>
       </div>
@@ -699,7 +699,7 @@ export default function Services() {
                     width={60}
                     height={60}
                   />
-                  <p className={activeService === service.id ? "ml-3" : "ml-3"}>
+                  <p className="ml-2 text-[18px]">
                     {service.title}
                   </p>
                 </li>

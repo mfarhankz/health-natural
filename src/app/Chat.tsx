@@ -1,6 +1,61 @@
+"use client";
+
 import Image from "next/image";
+import { useState } from "react";
+
+const chatUsers = [
+  {
+    id: 1,
+    img: "/user1.png",
+    alt: "sleep",
+    name: "Vida",
+    role: "Holistic Root Cause Coach",
+    isActive: true
+  },
+  {
+    id: 2,
+    img: "/user2.png",
+    alt: "sleep",
+    name: "Clarity",
+    role: "Supplement & Product Advisor"
+  },
+  {
+    id: 3,
+    img: "/user3.png",
+    alt: "sleep",
+    name: "Justin",
+    role: "Food-as-Medicine Strategist"
+  },
+  {
+    id: 4,
+    img: "/user2.png",
+    alt: "sleep",
+    name: "Dr. Mei",
+    role: "Traditional Chinese Medicine Guru"
+  },
+  {
+    id: 5,
+    img: "/user3.png",
+    alt: "sleep",
+    name: "Sage",
+    role: "Herbal Cure Queen"
+  },
+  {
+    id: 6,
+    img: "/user1.png",
+    alt: "sleep",
+    name: "NeuroNova",
+    role: "Mind Mechanic – Brain Upgrade"
+  }
+];
 
 export default function Chat() {
+  const [selectedUser, setSelectedUser] = useState(chatUsers[0]);
+
+  const handleUserClick = (user: typeof chatUsers[0]) => {
+    setSelectedUser(user);
+  };
+
   return (
     <div className="chat_section bg-[var(--foreground)] p-[50px] rounded-4xl relative bottom-[-50px]">
       <div className="flex flex-col items-center justify-center text-center">
@@ -15,48 +70,19 @@ export default function Chat() {
       </div>
       <div className="flex items-center justify-between">
         <ul className="w-[385px]">
-          <li className="flex items-center text-white chat_bg active">
-            <Image src="/user1.png" alt="sleep" width={74} height={74} />
-            <div className="ml-3">
-              <h3 className="leading-[28px]">Vida</h3>
-              <p>Holistic Root Cause Coach</p>
-            </div>
-          </li>
-          <li className="flex items-center text-white chat_bg">
-            <Image src="/user2.png" alt="sleep" width={74} height={74} />
-            <div className="ml-3">
-              <h3 className="leading-[28px]">Clarity</h3>
-              <p>Supplement & Product Advisor</p>
-            </div>
-          </li>
-          <li className="flex items-center text-white chat_bg">
-            <Image src="/user3.png" alt="sleep" width={74} height={74} />
-            <div className="ml-3">
-              <h3 className="leading-[28px]">Justin</h3>
-              <p>Food-as-Medicine Strategist</p>
-            </div>
-          </li>
-          <li className="flex items-center text-white chat_bg">
-            <Image src="/user2.png" alt="sleep" width={74} height={74} />
-            <div className="ml-3">
-              <h3 className="leading-[28px]">Dr. Mei</h3>
-              <p>Traditional Chinese Medicine Guru</p>
-            </div>
-          </li>
-          <li className="flex items-center text-white chat_bg">
-            <Image src="/user3.png" alt="sleep" width={74} height={74} />
-            <div className="ml-3">
-              <h3 className="leading-[28px]">Sage</h3>
-              <p>Herbal Cure Queen</p>
-            </div>
-          </li>
-          <li className="flex items-center text-white chat_bg">
-            <Image src="/user1.png" alt="sleep" width={74} height={74} />
-            <div className="ml-3">
-              <h3 className="leading-[28px]">NeuroNova</h3>
-              <p>Mind Mechanic – Brain Upgrade</p>
-            </div>
-          </li>
+          {chatUsers.map((user) => (
+            <li 
+              key={user.id} 
+              className={`flex items-center text-white chat_bg cursor-pointer ${selectedUser.id === user.id ? 'active' : ''}`}
+              onClick={() => handleUserClick(user)}
+            >
+              <Image src={user.img} alt={user.alt} width={74} height={74} />
+              <div className="ml-3">
+                <h4 className="leading-[28px]">{user.name}</h4>
+                <p>{user.role}</p>
+              </div>
+            </li>
+          ))}
           <li className="relative">
             <Image src="/chat_add.png" alt="sleep" width={385} height={403} />
             <div className="text-center text-white absolute bottom-[10px] left-0 right-0">
@@ -70,10 +96,10 @@ export default function Chat() {
         </ul>
         <div className="bg-white p-5 w-[calc(100%-375px)] rounded-[40px] h-[1010px] ml-2.5 relative">
           <div className="flex items-center">
-            <Image src="/user1.png" alt="sleep" width={74} height={74} />
+            <Image src={selectedUser.img} alt={selectedUser.alt} width={74} height={74} />
             <div className="ml-3">
-              <h2 className="leading-[35px]">NeuroNova</h2>
-              <p>Mind Mechanic – Brain Upgrade</p>
+              <h3 className="leading-[40px]">{selectedUser.name}</h3>
+              <p>{selectedUser.role}</p>
             </div>
           </div>
           <div className="p-5 bg-[#ebf9f6] w-fit rounded-2xl rounded-bl-none mt-5">

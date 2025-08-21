@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function Hero() {
   return (
     <div className="hero_shad">
-      <h2 className="w-[610px] leading-[45px] mb-5">
+      <h2 className="w-[640px] leading-[45px] mb-5">
         The #1 Natural Health App. Backed by Science, Powered by AI
       </h2>
       <p className="w-[500px] text-[22px] leading-[31px] tracking-[-0.44px]">

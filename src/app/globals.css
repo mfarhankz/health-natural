@@ -1,6 +1,37 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'TeXGyrePagella-Regular';
+  font-style: normal;
+  font-weight: normal;
+  src: local('TeXGyrePagella-Regular'), url('/texgyrepagella-regular.woff') format('woff');
+  }
+  
+
+  @font-face {
+  font-family: 'TeXGyrePagella-Italic';
+  font-style: normal;
+  font-weight: normal;
+  src: local('TeXGyrePagella-Italic'), url('/texgyrepagella-italic.woff') format('woff');
+  }
+  
+
+  @font-face {
+  font-family: 'TeXGyrePagella-Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: local('TeXGyrePagella-Bold'), url('/texgyrepagella-bold.woff') format('woff');
+  }
+  
+
+  @font-face {
+  font-family: 'TeXGyrePagella-BoldItalic';
+  font-style: normal;
+  font-weight: normal;
+  src: local('TeXGyrePagella-BoldItalic'), url('/texgyrepagella-bolditalic.woff') format('woff');
+  }
+
 :root {
   --background: #ffffff;
   --foreground: #142049;
@@ -36,8 +67,9 @@ h6,
 h1 span,
 h2 span,
 h3 span {
-  font-family: "DM Serif Text", serif !important;
+  font-family: TeXGyrePagella-Bold, serif !important;
   font-weight: 400;
+  letter-spacing: -0.8px;
 }
 
 h1 {
@@ -68,7 +100,7 @@ b{
   overflow: hidden;
 }
 .inner_container {
-  width: 1400px;
+  width: 1450px;
   margin: 0 auto;
   padding: 0;
   overflow: hidden;
@@ -179,15 +211,14 @@ b{
   border-radius: 15px;
   border: 1px solid rgba(20, 32, 73, 0.15);
   background: #fff;
-  backdrop-filter: blur(10px);
-  padding: 10px 5px 10px 5px;
+  padding: 5px;
   width: 100%;
 }
 
 .back_shad {
   background: linear-gradient(90deg, #fcf8f2 0%, #f8eede 50%, #fcf8f2 100%);
   width: 100%;
-  padding: 50px 100px;
+  padding: 30px 100px;
   margin: 100px 0 50px 0;
   text-align: center;
 }
@@ -216,7 +247,7 @@ b{
   margin-bottom: 8px;
   cursor: pointer;
 }
-.chat_bg.active:before {
+.chat_bg.active:before, .chat_bg.active:hover:before {
   background: linear-gradient(308deg, rgba(62, 192, 169, 0.40) 5.28%, #3EC0A9 97.94%);
   opacity: 1;
   border: 0;
@@ -349,6 +380,7 @@ box-shadow: -30px 0 100px 0 rgba(36, 48, 86, 0.20);
   margin: 5px 0;
   cursor: pointer;
   height: 80px;
+  padding: 0 10px;
 }
 
 .improve_nav li:hover {
