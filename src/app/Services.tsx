@@ -679,9 +679,9 @@ export default function Services() {
       <div className="flex flex-col items-center justify-center text-center mb-10">
         <h2 className="">What Do You Want to Improve Today?</h2>
       </div>
-      <div className="grid grid-cols-2 gap-5">
+      <div className="grid lg:grid-cols-2 grid-cols-1 gap-5">
         <div className="flex items-start justify-center">
-          <div className="improve_nav">
+          <div className="improve_nav lg:w-[568px] w-full">
             <h3>Select your condition</h3>
             <p>Which of the following are you having trouble with</p>
             <ul className="mt-5">
@@ -709,7 +709,7 @@ export default function Services() {
         </div>
         <div>
           {activeServiceData && (
-            <div className="tab-1">
+            <div className="tab-1 py-4 px-5">
               <div className="flex items-center">
                 <Image
                   src={activeServiceData?.img || "/longevity.png"}
@@ -726,7 +726,7 @@ export default function Services() {
                     {activeServiceData?.description ||
                       "Tell us what's troubling you most with your sleep. Choose from issues like trouble falling asleep, staying asleep, waking up at night, or poor sleep quality and get personalized natural solutions instantly."}
                   </p>
-                  <div className="grid grid-cols-2 gap-3">
+                  <div className="grid md:grid-cols-2 grid-cols-1 gap-3">
                     {activeServiceData?.categories.map((category) => (
                       <div
                         key={category.id}
@@ -761,7 +761,7 @@ export default function Services() {
                     )?.step_2?.description ||
                       "What should I know and can I do naturally?"}
                   </p>
-                  <div className="grid grid-cols-2 gap-3">
+                  <div className="grid md:grid-cols-2 grid-cols-1 gap-3">
                     {activeServiceData?.categories
                       .find((category) => category.id === selectedCategory)
                       ?.step_2?.options.map((option) => (

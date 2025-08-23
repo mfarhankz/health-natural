@@ -4,7 +4,7 @@ export default function CustomerRating() {
   return (
     <div className="review">
       <div className="flex flex-col items-center justify-center">
-        <h2 className="leading-[38px] tracking-[-0.8px]">
+        <h2 className="leading-[38px] tracking-[-0.8px] text-center">
           HealisticMD’s Customer Rating
         </h2>
         <p className="mb-5 text-[#F77F0F] text-[18px]">
@@ -21,7 +21,7 @@ export default function CustomerRating() {
           4.8
         </span>
       </div>
-      <div className="grid grid-cols-2 gap-5 mt-10">
+      <div className="grid lg:grid-cols-2 grid-cols-1 gap-5 mt-10">
         <div className="card">
           <Image src="/coma.svg" alt="coma" width={54} height={40} />
           <p className="mt-5">
@@ -32,7 +32,7 @@ export default function CustomerRating() {
             HealisticMD has all the info I need in one place. It gave me
             various...
           </p>
-          <div className="mt-5 flex items-center justify-between">
+          <div className="mt-5 lg:flex items-center justify-between">
             <div className="flex items-center">
               <span className="flex w-[107px] h-[107px] mr-4">
                 <Image
@@ -63,6 +63,7 @@ export default function CustomerRating() {
                 alt="rating_starts"
                 width={124}
                 height={21}
+                className="lg:ml-0 ml-auto"
               />
               <h3>5.0</h3>
             </div>
@@ -78,7 +79,7 @@ export default function CustomerRating() {
             HealisticMD has all the info I need in one place. It gave me
             various...
           </p>
-          <div className="mt-5 flex items-center justify-between">
+          <div className="mt-5 lg:flex items-center justify-between">
             <div className="flex items-center">
               <span className="flex w-[107px] h-[107px] mr-4">
                 <Image
@@ -109,12 +110,13 @@ export default function CustomerRating() {
                 alt="rating_starts"
                 width={124}
                 height={21}
+                className="lg:ml-0 ml-auto"
               />
               <h3>5.0</h3>
             </div>
           </div>
         </div>
-        <div className="card col-span-2">
+        <div className="card lg:col-span-2 col-span-1">
           <Image src="/coma.svg" alt="coma" width={54} height={40} />
           <p className="mt-5">
             I absolutely love this app! It has helped me, my family &
@@ -127,7 +129,7 @@ export default function CustomerRating() {
             industry. I love it! Must try!!! A new reliable resource
             everyone I have introduced it to. Thank you!
           </p>
-          <div className="mt-5 flex items-center justify-between">
+          <div className="mt-5 lg:flex items-center justify-between">
             <div className="flex items-center">
               <span className="flex w-[107px] h-[107px] mr-4">
                 <Image
@@ -158,6 +160,7 @@ export default function CustomerRating() {
                 alt="rating_starts"
                 width={124}
                 height={21}
+                className="lg:ml-0 ml-auto"
               />
               <h3>4.5</h3>
             </div>

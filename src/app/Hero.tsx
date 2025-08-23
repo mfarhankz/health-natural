@@ -2,16 +2,16 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <div className="hero_shad">
-      <h2 className="w-[640px] leading-[45px] mb-5">
+    <div className="hero_shad lg:py-28 py-10 lg:px-24 px-5">
+      <h2 className="lg:w-[640px] w-full leading-[45px] mb-5">
         The #1 Natural Health App. Backed by Science, Powered by AI
       </h2>
-      <p className="w-[500px] text-[22px] leading-[31px] tracking-[-0.44px]">
+      <p className="lg:w-[500px] w-full text-[22px] leading-[31px] tracking-[-0.44px]">
         “Trusted by 7,000+ users worldwide. Feel better naturally with 24/7
         AI health coaches and <br />
         evidence-based natural remedies.
       </p>
-      <a href="javascript:" className="btn_primary_with_shad mt-10">
+      <a href="javascript:" className="btn_primary_with_shad lg:w-[395px] w-full mt-10">
         Start Free 3-Day Trial 
         <Image
           src="/arrow.svg"
@@ -22,7 +22,7 @@ export default function Hero() {
         />
         <small>Save 50% Today</small>
       </a>
-      <div className="absolute bottom-[-20px] right-[130px] flex items-center">
+      <div className="lg:absolute bottom-[-20px] lg:right-[130px] -z-10 right-[10px] flex items-center">
         <Image
           src="/hero_img.png"
           alt="hero_img"

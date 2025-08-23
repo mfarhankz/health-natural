@@ -57,7 +57,7 @@ export default function Chat() {
   };
 
   return (
-    <div className="chat_section bg-[var(--foreground)] p-[50px] rounded-4xl relative bottom-[-50px]">
+    <div className="chat_section bg-[var(--foreground)] lg:p-[50px] p-5 rounded-4xl relative bottom-[-50px]">
       <div className="flex flex-col items-center justify-center text-center">
         <h2 className="text-white">
           Meet Your <span className="text-[#FFCD1A]">24/7</span> AI Health Coaches
@@ -68,8 +68,8 @@ export default function Chat() {
           stress, gut health, and more.
         </p>
       </div>
-      <div className="flex items-center justify-between">
-        <ul className="w-[385px]">
+      <div className="lg:flex items-center justify-between">
+        <ul className="lg:w-[385px] w-full">
           {chatUsers.map((user) => (
             <li 
               key={user.id} 
@@ -83,7 +83,7 @@ export default function Chat() {
               </div>
             </li>
           ))}
-          <li className="relative">
+          <li className="relative my-2">
             <Image src="/chat_add.png" alt="sleep" width={385} height={403} />
             <div className="text-center text-white absolute bottom-[10px] left-0 right-0">
               <h3 className="mb-2">Download our App</h3>
@@ -94,7 +94,7 @@ export default function Chat() {
             </div>
           </li>
         </ul>
-        <div className="bg-white p-5 w-[calc(100%-375px)] rounded-[40px] h-[1010px] ml-2.5 relative">
+        <div className="bg-white p-5 lg:w-[calc(100%-375px)] w-full rounded-[40px] lg:h-[1010px] h-max lg:ml-2.5 relative">
           <div className="flex items-center">
             <Image src={selectedUser.img} alt={selectedUser.alt} width={74} height={74} />
             <div className="ml-3">

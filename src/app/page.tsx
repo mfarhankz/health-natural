@@ -9,7 +9,7 @@ import MobileApp from "./MobileApp";
 
 export default function Home() {
   return (
-    <div className="container">
+    <div className="container mx-auto py-5 px-2">
       <div className="inner_container rounded-[70px]">
         <Hero />
 
@@ -20,9 +20,9 @@ export default function Home() {
 
       <Chat />
 
-      <div className="bg-[#FCF8F2] p-[100px] pb-[50px]">
+      <div className="bg-[#FCF8F2] xl:p-[100px] p-5 pb-[50px]">
 
-       <MobileApp />
+       {/* <MobileApp /> */}
 
         <Store />
 

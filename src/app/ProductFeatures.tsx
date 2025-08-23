@@ -48,7 +48,7 @@ const products: Product[] = [
 
 export default function ProductFeatures() {
   return (
-    <div className="grid grid-cols-3 bg-white rounded-[15px] p-6 gap-3 mx-[100px] relative bottom-[40px]">
+    <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 bg-white rounded-[15px] p-6 gap-3  xl:mx-[100px] mx-0 relative bottom-[40px]">
       {products.map((product, idx) => (
         <div className="hero_bottom_box flex items-center" key={idx}>
           <Image src={product.img} alt={product.alt} width={82} height={82} className="mr-1" />
