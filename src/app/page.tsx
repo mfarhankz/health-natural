@@ -20,9 +20,9 @@ export default function Home() {
 
       <Chat />
 
-      <div className="bg-[#FCF8F2] xl:p-[100px] p-5 pb-[50px]">
+      <div className="bg-[#FCF8F2] xl:p-[100px] pb-[50px] xl:my-0 my-20">
 
-       {/* <MobileApp /> */}
+       <MobileApp />
 
         <Store />
 

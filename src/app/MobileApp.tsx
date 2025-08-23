@@ -10,10 +10,10 @@ export default function MobileApp() {
         </p>
         <Image src="/hna2.svg" alt="hero_img" width={278} height={211} />
       </div>
-      <div className="grid grid-cols-3 relative h-[680px]">
-        <div className="w-[450px]">
+      <div className="grid xl:grid-cols-3 lg:grid-cols-2 grid-cols-1 relative lg:h-[680px]">
+        <div className="xl:w-[450px] w-full">
           <div className="mb-20">
-            <div className="flex items-center">
+            <div className="flex items-center lg:justify-normal justify-center ">
               <h3 className="mr-2 bg-[#FFCD1A] rounded-full w-[53px] h-[53px] flex items-center justify-center text-[30px]">
                 1
               </h3>
@@ -30,12 +30,12 @@ export default function MobileApp() {
                 alt="step1"
                 width={364}
                 height={210}
-                className="ml-[25px] mt-5"
+                className="lg:ml-[25px] mt-5 mx-auto"
               />
             </div>
           </div>
-          <div className="mb-5">
-            <div className="flex items-center">
+          <div className="mb-10 lg:mb-0">
+            <div className="flex items-center lg:justify-normal justify-center">
               <h3 className="mr-2 bg-[#FFCD1A] rounded-full w-[53px] h-[53px] flex items-center justify-center text-[30px]">
                 3
               </h3>
@@ -52,23 +52,23 @@ export default function MobileApp() {
                 alt="step3"
                 width={364}
                 height={167}
-                className="ml-[25px] mt-5"
+                className="lg:ml-[25px] mt-5 mx-auto"
               />
             </div>
           </div>
         </div>
-        <div className="w-[500px]">
+        <div className="xl:w-[500px] w-full xl:block hidden">
           <Image
             src="/hand_mobile.png"
             alt="hand_mobile"
             width={671}
             height={825}
-            className="absolute top-[-25px] right-[200px]"
+            className="lg:absolute top-[-25px] xl:right-[200px]"
           />
         </div>
-        <div className="w-[500px] ml-[50px]">
+        <div className="xl:w-[500px] w-full lg:ml-[50px]">
           <div className="mb-20">
-            <div className="flex items-center">
+            <div className="flex items-center lg:justify-normal justify-center">
               <h3 className="mr-2 bg-[#FFCD1A] rounded-full w-[53px] h-[53px] flex items-center justify-center text-[30px]">
                 2
               </h3>
@@ -85,12 +85,12 @@ export default function MobileApp() {
                 alt="step2"
                 width={364}
                 height={193}
-                className="ml-[25px] mt-5"
+                className="lg:ml-[25px] mt-5 mx-auto"
               />
             </div>
           </div>
-          <div className="mb-5">
-            <div className="flex items-center">
+          <div className="mb-10 lg:mb-0 ">
+            <div className="flex items-center lg:justify-normal justify-center">
               <h3 className="mr-2 bg-[#FFCD1A] rounded-full w-[53px] h-[53px] flex items-center justify-center text-[30px]">
                 4
               </h3>
@@ -107,7 +107,7 @@ export default function MobileApp() {
                 alt="step4"
                 width={364}
                 height={164}
-                className="ml-[25px] mt-5"
+                className="lg:ml-[25px] mt-5 mx-auto"
               />
             </div>
           </div>
